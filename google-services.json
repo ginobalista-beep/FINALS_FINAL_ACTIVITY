@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "712375651301",
+    "project_id": "finals-final-activity-c2090",
+    "storage_bucket": "finals-final-activity-c2090.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:712375651301:android:1aeb5147cf33c702ae3d0c",
+        "android_client_info": {
+          "package_name": "com.example.finalsfinalactivity"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBoItIHu-gK_F_faHt0eABmeBcCdVvTN8U"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
